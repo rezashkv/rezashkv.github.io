@@ -1,4 +1,7 @@
 # Newest first. `html` may contain inline links.
+- date: "Sep 2026"
+  html: '<a class="link" href="https://arxiv.org/abs/2610.32127">MPQ</a> is accepted at <a class="link" href="https://neurips.cc">NeurIPS 2026</a>.'
+
 - date: "Jun 2026"
   html: '<a class="link" href="https://arxiv.org/abs/2607.04461">Flash-BoN</a> is accepted at <a class="link" href="https://eccv.ecva.net">ECCV 2026</a>.'
 
